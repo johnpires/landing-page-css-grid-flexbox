@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevFlow — Gerencie seus projetos com inteligência</title>
+  <meta name="description" content="DevFlow automatiza seu workflow de desenvolvimento. Do commit ao deploy, tudo em um lugar.">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components/navbar.css">
+  <link rel="stylesheet" href="css/components/hero.css">
+  <link rel="stylesheet" href="css/components/features.css">
+  <link rel="stylesheet" href="css/components/pricing.css">
+  <link rel="stylesheet" href="css/components/testimonials.css">
+  <link rel="stylesheet" href="css/components/footer.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">DevFlow</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Funcionalidades</a></li>
+        <li><a href="#pricing">Preços</a></li>
+        <li><a href="#testimonials">Depoimentos</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost">Entrar</a>
+        <a href="#" class="btn btn-primary">Começar grátis</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">✨ Novo: Integração com GitHub Actions</span>
+        <h1 class="hero-title">
+          Gerencie seus projetos
+          <span class="hero-highlight">com inteligência</span>
+        </h1>
+        <p class="hero-desc">
+          DevFlow automatiza seu workflow de desenvolvimento.
+          Do commit ao deploy, tudo em um lugar.
+        </p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary btn-lg">Começar grátis</a>
+          <a href="#" class="btn btn-ghost btn-lg">Ver demo →</a>
+        </div>
+        <p class="hero-social-proof">+2.000 times já usam o DevFlow</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Funcionalidades</span>
+        <h2 class="section-title">Por que escolher o DevFlow?</h2>
+        <p class="section-desc">Tudo que você precisa para gerenciar projetos de software com eficiência.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card animate-on-scroll">
+          <div class="feature-icon">🚀</div>
+          <h3 class="feature-title">Deploy Automático</h3>
+          <p class="feature-desc">Configure pipelines de CI/CD com um clique. Integra com GitHub, GitLab e Bitbucket.</p>
+        </article>
+        <article class="feature-card animate-on-scroll">
+          <div class="feature-icon">🛡️</div>
+          <h3 class="feature-title">Segurança Avançada</h3>
+          <p class="feature-desc">Varredura de vulnerabilidades em tempo real. SAST, DAST e análise de dependências.</p>
+        </article>
+        <article class="feature-card animate-on-scroll">
+          <div class="feature-icon">📊</div>
+          <h3 class="feature-title">Analytics em Tempo Real</h3>
+          <p class="feature-desc">Monitore performance, erros e uso. Alertas inteligentes antes que seus usuários percebam.</p>
+        </article>
+        <article class="feature-card animate-on-scroll">
+          <div class="feature-icon">👥</div>
+          <h3 class="feature-title">Colaboração em Equipe</h3>
+          <p class="feature-desc">Code review, aprovações e notificações. Trabalhe junto mesmo à distância.</p>
+        </article>
+        <article class="feature-card animate-on-scroll">
+          <div class="feature-icon">⚙️</div>
+          <h3 class="feature-title">Ambientes Isolados</h3>
+          <p class="feature-desc">Preview deployments para cada pull request. Teste antes de colocar em produção.</p>
+        </article>
+        <article class="feature-card animate-on-scroll">
+          <div class="feature-icon">☁️</div>
+          <h3 class="feature-title">Multi-Cloud</h3>
+          <p class="feature-desc">Deploy em AWS, GCP, Azure ou no seu próprio servidor. Você escolhe onde rodar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Preços</span>
+        <h2 class="section-title">Simples e transparente</h2>
+        <p class="section-desc">Sem surpresas na fatura. Cancele quando quiser.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card animate-on-scroll">
+          <div class="plan-header">
+            <h3 class="plan-name">Starter</h3>
+            <div class="plan-price">
+              <span class="price">Grátis</span>
+            </div>
+            <p class="plan-desc">Perfeito para projetos pessoais</p>
+          </div>
+          <ul class="plan-features">
+            <li>3 projetos</li>
+            <li>1 usuário</li>
+            <li>Deploy manual</li>
+            <li>5 GB de storage</li>
+          </ul>
+          <a href="#" class="btn btn-ghost pricing-cta">Começar grátis</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured animate-on-scroll">
+          <div class="plan-badge">Mais popular</div>
+          <div class="plan-header">
+            <h3 class="plan-name">Pro</h3>
+            <div class="plan-price">
+              <span class="price">R$ 99</span>
+              <span class="period">/mês</span>
+            </div>
+            <p class="plan-desc">Para times em crescimento</p>
+          </div>
+          <ul class="plan-features">
+            <li>Projetos ilimitados</li>
+            <li>5 usuários</li>
+            <li>CI/CD automático</li>
+            <li>Analytics básico</li>
+            <li>50 GB de storage</li>
+          </ul>
+          <a href="#" class="btn btn-primary pricing-cta">Assinar Pro</a>
+        </div>
+
+        <div class="pricing-card animate-on-scroll">
+          <div class="plan-header">
+            <h3 class="plan-name">Enterprise</h3>
+            <div class="plan-price">
+              <span class="price">R$ 299</span>
+              <span class="period">/mês</span>
+            </div>
+            <p class="plan-desc">Para empresas e grandes times</p>
+          </div>
+          <ul class="plan-features">
+            <li>Tudo do Pro</li>
+            <li>Usuários ilimitados</li>
+            <li>SSO e SAML</li>
+            <li>Analytics avançado</li>
+            <li>Suporte dedicado</li>
+          </ul>
+          <a href="#" class="btn btn-ghost pricing-cta">Falar com vendas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Depoimentos</span>
+        <h2 class="section-title">O que nossos clientes dizem</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card animate-on-scroll">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"O DevFlow reduziu nosso tempo de deploy em 80%. Hoje o que levava 2 horas leva 15 minutos."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JM</div>
+            <div class="author-info">
+              <strong>João Mendes</strong>
+              <span>CTO na Fintech XYZ</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate-on-scroll">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"A melhor ferramenta de DevOps que já usei. Interface incrível e suporte sempre presente."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AL</div>
+            <div class="author-info">
+              <strong>Ana Lima</strong>
+              <span>Dev Lead na Startup ABC</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate-on-scroll">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Integrou com nosso GitHub em 5 minutos. Nunca mais tivemos downtime inesperado em produção."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PC</div>
+            <div class="author-info">
+              <strong>Pedro Costa</strong>
+              <span>Engenheiro Sênior na Corp 123</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">DevFlow</a>
+          <p>A plataforma de DevOps para times modernos que querem entregar mais rápido com qualidade.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter">TW</a>
+            <a href="#" aria-label="GitHub">GH</a>
+            <a href="#" aria-label="LinkedIn">LI</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Produto</h4>
+          <ul>
+            <li><a href="#">Funcionalidades</a></li>
+            <li><a href="#">Preços</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Carreiras</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Receba dicas de DevOps toda semana.</p>
+          <form class="newsletter-form" onsubmit="return false;">
+            <input type="email" placeholder="seu@email.com" aria-label="E-mail">
+            <button type="submit" class="btn btn-primary">Assinar</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 DevFlow. Todos os direitos reservados.</p>
+        <div class="footer-legal">
+          <a href="#">Privacidade</a>
+          <a href="#">Termos</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
